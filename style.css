@@ -190,3 +190,7 @@ footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line);
   .skills li { flex-direction: column-reverse; align-items: flex-start; gap: 4px; }
 }
 @media (max-width: 359px) { .skills { grid-template-columns: repeat(2, 1fr); } }
+
+.hiscores { margin: 18px 0 0; }
+.hiscores img { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(0, 8, 40, 0.45); }
+.hiscores figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
