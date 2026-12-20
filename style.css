@@ -166,3 +166,14 @@ footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line);
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Experience timeline */
+.timeline { list-style: none; margin: 0; padding: 0 0 0 22px; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 5px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(180deg, var(--cobalt), var(--line)); border-radius: 2px; }
+.timeline li { position: relative; padding: 2px 0 18px; display: grid; grid-template-columns: 1fr; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before { content: ""; position: absolute; left: -22px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--cobalt-hi); }
+.timeline li:first-child::before { background: var(--cobalt-hi); box-shadow: 0 0 0 4px rgba(61,107,255,.25); }
+.timeline .when { font-size: 13px; color: var(--cobalt-hi); font-weight: 600; letter-spacing: 0.02em; }
+.timeline b { font: 650 17px/1.3 var(--display); }
+.timeline .org { color: var(--muted); font-size: 15px; }
