@@ -3,77 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Projects and sites by Adeet Phanse.">
-  <meta name="theme-color" content="#12102a">
+  <meta name="description" content="Projects by Adeet Phanse.">
+  <meta name="theme-color" content="#07112b">
   <title>Projects · Adeet Phanse</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="status" role="status">
-    <span class="ok">all systems operational</span>
-    <span>on-call: adeet</span>
-    <span>p99: snappy</span>
-  </div>
   <div class="wrap">
     <nav>
-      <a class="brand" href="./"><span class="spark">✦</span> adeet.phanse</a>
+      <a class="brand" href="./"><span class="mark">AP</span>Adeet Phanse</a>
       <div class="tabs">
         <a href="./">Home</a>
         <a href="projects.html" aria-current="page">Projects</a>
+        <a href="personal.html">Personal</a>
       </div>
     </nav>
 
     <main>
-      <h1>Projects<span class="kao">(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧</span></h1>
-      <p class="lead">A binder of things I've built. Tap a card to play.</p>
+      <h1>Projects</h1>
+      <p class="lead">Web apps and games I've designed and shipped. Select a project to open it.</p>
 
       <h2>Developer portfolio</h2>
-      <div class="binder">
-        <a class="mtg c-g" href="https://phansa.github.io/mongovsmuse/">
-          <div class="mtg-bar"><span>Mongo vs Muse</span><span class="pips" aria-hidden="true"><i class="pip g"></i><i class="pip g"></i></span></div>
-          <div class="mtg-art"><img src="images/projects/mongo-vs-muse.webp" alt="Screenshot of Mongo vs Muse" width="800" height="500" loading="lazy"></div>
-          <div class="mtg-type"><span>Game — Lane Defense</span><span class="rarity" aria-hidden="true">◆</span></div>
-          <div class="mtg-text">
-            <p>Plant Mongo plants in the lanes to stop the Muses before they reach the Grove. Two campaign acts, endless waves, and an AI gardener you boss around.</p>
-            <p class="flavor">“MongoDB is web scale.”</p>
+      <div class="grid">
+        <a class="proj" href="https://phansa.github.io/mongovsmuse/">
+          <div class="shot"><img src="images/projects/mongo-vs-muse.webp" alt="Screenshot of Mongo vs Muse" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="kind">Game</span>
+            <strong>Mongo vs Muse</strong>
+            <p>Plant Mongo plants in the lanes to stop the Muses before they reach the Grove. Two campaign acts, an endless mode and an AI gardener you direct.</p>
+            <ul class="tags"><li>React</li><li>Vite</li></ul>
           </div>
-          <div class="mtg-foot"><span>Open it &rarr;</span><span class="pt">React / Vite</span></div>
         </a>
-        <a class="mtg c-w" href="https://phansa.github.io/NostalgiaMTGReact/">
-          <div class="mtg-bar"><span>Nostalgia MTG</span><span class="pips" aria-hidden="true"><i class="pip w"></i><i class="pip u"></i></span></div>
-          <div class="mtg-art"><img src="images/projects/nostalgia-mtg.webp" alt="Screenshot of Nostalgia MTG" width="800" height="500" loading="lazy"></div>
-          <div class="mtg-type"><span>Simulator — Booster Pack</span><span class="rarity" aria-hidden="true">◆</span></div>
-          <div class="mtg-text">
-            <p>Pick almost any Magic: The Gathering set and crack a booster pack from a gilded cabinet of packs.</p>
-            <p class="flavor">“Just one more pack.”</p>
+        <a class="proj" href="https://phansa.github.io/NostalgiaMTGReact/">
+          <div class="shot"><img src="images/projects/nostalgia-mtg.webp" alt="Screenshot of Nostalgia MTG" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="kind">Simulator</span>
+            <strong>Nostalgia MTG</strong>
+            <p>Pick a Magic: The Gathering set and open a booster pack from it, from 1990s classics to current releases.</p>
+            <ul class="tags"><li>React</li></ul>
           </div>
-          <div class="mtg-foot"><span>Open it &rarr;</span><span class="pt">React</span></div>
         </a>
-        <a class="mtg c-b" href="https://phansa.github.io/OldSchoolRunescapeClueGenerator/">
-          <div class="mtg-bar"><span>OSRS Clue Generator</span><span class="pips" aria-hidden="true"><i class="pip b"></i></span></div>
-          <div class="mtg-art"><img src="images/projects/osrs-clue-generator.webp" alt="Screenshot of the OSRS Clue Generator" width="800" height="500" loading="lazy"></div>
-          <div class="mtg-type"><span>Tool — Loot Simulator</span><span class="rarity" aria-hidden="true">◆</span></div>
-          <div class="mtg-text">
-            <p>Open Old School RuneScape clue caskets for every tier with real drop rates and live Grand Exchange prices. Open 1, 10 or 100 at once.</p>
-            <p class="flavor">“Surely the next one is 3rd age.”</p>
+        <a class="proj" href="https://phansa.github.io/OldSchoolRunescapeClueGenerator/">
+          <div class="shot"><img src="images/projects/osrs-clue-generator.webp" alt="Screenshot of OSRS Clue Generator" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="kind">Tool</span>
+            <strong>OSRS Clue Generator</strong>
+            <p>Opens Old School RuneScape clue caskets for every tier using real drop rates, with live Grand Exchange prices and a collection log.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li></ul>
           </div>
-          <div class="mtg-foot"><span>Open it &rarr;</span><span class="pt">React / TS</span></div>
         </a>
-        <a class="mtg c-r" href="https://phansa.github.io/Snake/">
-          <div class="mtg-bar"><span>Snake’s Bizarre Adventure</span><span class="pips" aria-hidden="true"><i class="pip r"></i><i class="pip r"></i></span></div>
-          <div class="mtg-art"><img src="images/projects/snake.webp" alt="Screenshot of Snake’s Bizarre Adventure" width="800" height="500" loading="lazy"></div>
-          <div class="mtg-type"><span>Game — Arcade</span><span class="rarity" aria-hidden="true">◆</span></div>
-          <div class="mtg-text">
-            <p>Snake, but you’re fighting DIO. Ram him to grow your tail, dodge knives, and stop time yourself.</p>
-            <p class="flavor">“ZA WARUDO!”</p>
+        <a class="proj" href="https://phansa.github.io/Snake/">
+          <div class="shot"><img src="images/projects/snake.webp" alt="Screenshot of Snake's Bizarre Adventure" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="kind">Game</span>
+            <strong>Snake's Bizarre Adventure</strong>
+            <p>Snake reworked as a boss fight. Ram the boss to grow your tail, dodge thrown knives and stop time with power-ups. Plays with touch on phones.</p>
+            <ul class="tags"><li>JavaScript</li></ul>
           </div>
-          <div class="mtg-foot"><span>Open it &rarr;</span><span class="pt">Vanilla JS</span></div>
         </a>
       </div>
-      <p class="muted" style="margin-top:28px">More experiments live on <a href="https://github.com/Phansa">GitHub</a>.</p>
+      <p class="muted" style="margin-top:28px">More work is on <a href="https://github.com/Phansa">GitHub</a>.</p>
     </main>
-    <footer>Thanks for visiting, have a great day! <span class="kao">(｡•̀ᴗ-)✧</span></footer>
+    <footer><span>&copy; Adeet Phanse</span><span><a href="https://github.com/Phansa">GitHub</a> · <a href="https://www.linkedin.com/in/adeet-phanse-4a07b1100">LinkedIn</a></span></footer>
   </div>
 </body>
 </html>
