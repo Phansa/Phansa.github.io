@@ -58,6 +58,11 @@ nav { display: flex; align-items: center; justify-content: space-between; gap: 1
 }
 .tabs a:hover { text-decoration: none; color: var(--fg); }
 .tabs a[aria-current="page"] { color: #fff; background: var(--cobalt); }
+/* Four tabs don't fit at full padding on narrow phones: span the row and share the space. */
+@media (max-width: 400px) {
+  .tabs { width: 100%; }
+  .tabs a { flex: 1 1 auto; justify-content: center; padding: 0 6px; }
+}
 
 /* Type */
 h1 { font: 750 clamp(34px, 8vw, 50px)/1.08 var(--display); letter-spacing: -0.03em; margin: 52px 0 16px; }
